@@ -1,8 +1,0 @@
-CREATE TABLE polls (
-    id BIGINT AUTO_INCREMENT PRIMARY KEY,
-    question VARCHAR(500) NOT NULL,
-    created_by BIGINT NOT NULL,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE CASCADE,
-    INDEX idx_created_at (created_at)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
